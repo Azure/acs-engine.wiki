@@ -24,10 +24,6 @@ Stretch:
 
 The definitive source of information is [the milestone](https://github.com/Azure/acs-engine/milestone/1)
 
-
-## 0.2.0 
-TBD
-
 ***
 
 # Historical Releases
