@@ -7,7 +7,6 @@ This is the official roadmap for the Microsoft acs-engine project.
 - Improve e2e functional testing, introduce Ginkgo as test runner for unit and e2e tests
 - Introduce golang coding conventions to project
 - Using glide to manage go dependencies for the project
-- [Kubernetes] Support clusters w/o public IPs
 - [Kubernetes] Configurable OS disk size for masters and agents 
 - [Kubernetes] Support for Kubernetes v1.5.7, v1.6.3
 - [Kubernetes] GPU support on Kubernetes
