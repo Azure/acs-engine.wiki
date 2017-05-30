@@ -8,7 +8,7 @@ This is the official roadmap for the Microsoft acs-engine project.
 - Introduce golang coding conventions to project
 - Using glide to manage go dependencies for the project
 - [Kubernetes] Configurable OS disk size for masters and agents 
-- [Kubernetes] Support for Kubernetes v1.5.7, v1.6.3
+- [Kubernetes] Support for Kubernetes v1.5.7
 - [Kubernetes] GPU support on Kubernetes
 - Numerous fixes
 
