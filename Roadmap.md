@@ -9,7 +9,7 @@ This is the official roadmap for the Microsoft acs-engine project.
     - DCOS: walkthrough
     - Swarm: walkthrough
     - Versioned APIs: deployments on each API version
-  - All tests must be reliable, absence of intermittent platform failures
+  - All tests must be reliable and absent of intermittent platform failures
   - Automated tooling for tagging and creating a release
 - Introduce golang coding conventions to project
 - Using glide to manage go dependencies for the project
