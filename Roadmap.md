@@ -3,21 +3,22 @@ This is the official roadmap for the Microsoft acs-engine project.
 # 1.0.0 Roadmap
 
 # 0.1.0
-- A release process exists​. Yay!
-  - Core Scenarios pass for all walkthroughs
-    - K8s and Windows: walkthrough works
-    - DCOS: walkthrough
-    - Swarm: walkthrough
-    - Versioned APIs: deployments on each API version
+This is the first versioned of acs-engine. Notable changes in this release include:
+- A release process exists using [SemVer 2.0](http://semver.org/spec/v2.0.0.html) to version releases
+- Using glide to manage go dependencies for the project
+- [Kubernetes] Configurable OS disk size for masters and agents 
+- [Kubernetes] Support for Kubernetes v1.5.7
+
+# 0.2.0
+Improved CI for Core Scenarios pass for all walkthroughs
+  - K8s and Windows: walkthrough works
+  - DCOS: walkthrough
+  - Swarm: walkthrough
+  - Versioned APIs: deployments on each API version
   - All tests must be reliable and absent of intermittent platform failures
   - Automated tooling for tagging and creating a release
 - Introduce golang coding conventions to project
-- Using glide to manage go dependencies for the project
-
-Stretch:
 - Making CI public
-- [Kubernetes] Configurable OS disk size for masters and agents 
-- [Kubernetes] Support for Kubernetes v1.5.7
 - [Kubernetes] GPU support on Kubernetes
 
 
