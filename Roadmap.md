@@ -9,6 +9,9 @@ This is the first versioned of acs-engine. Notable changes in this release inclu
 - [Kubernetes] Configurable OS disk size for masters and agents 
 - [Kubernetes] Support for Kubernetes v1.5.7
 
+The definitive source of information is [the milestone](https://github.com/Azure/acs-engine/milestone/1)
+
+
 # 0.2.0
 Improved CI for Core Scenarios pass for all walkthroughs
   - K8s and Windows: walkthrough works
@@ -20,10 +23,6 @@ Improved CI for Core Scenarios pass for all walkthroughs
 - Introduce golang coding conventions to project
 - Making CI public
 - [Kubernetes] GPU support on Kubernetes
-
-
-
-The definitive source of information is [the milestone](https://github.com/Azure/acs-engine/milestone/1)
 
 ***
 
