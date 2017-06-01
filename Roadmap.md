@@ -13,7 +13,7 @@ The definitive source of information is [the milestone](https://github.com/Azure
 
 
 # 0.2.0
-Improved CI for Core Scenarios pass for all walkthroughs
+- Improved CI for Core Scenarios pass for all walkthroughs
   - K8s and Windows: walkthrough works
   - DCOS: walkthrough
   - Swarm: walkthrough
