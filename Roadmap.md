@@ -6,11 +6,8 @@ This is the official roadmap for the Microsoft acs-engine project.
 This is the first versioned release of acs-engine. Notable changes in this release include:
 - A release process exists using [SemVer 2.0](http://semver.org/spec/v2.0.0.html) to version releases
 - Using glide to manage go dependencies for the project
-- [Kubernetes] Configurable OS disk size for masters and agents 
-- [Kubernetes] Support for Kubernetes v1.5.7
 
 The definitive source of information is [the milestone](https://github.com/Azure/acs-engine/milestone/1)
-
 
 # 0.2.0
 - Improved CI for Core Scenarios pass for all walkthroughs
@@ -23,6 +20,9 @@ The definitive source of information is [the milestone](https://github.com/Azure
 - Introduce golang coding conventions to project
 - Making CI public
 - [Kubernetes] GPU support on Kubernetes
+- [Kubernetes] Support for cloud provider exponential backoff
+
+The definitive source of information is [the milestone](https://github.com/Azure/acs-engine/milestone/2)
 
 ***
 
